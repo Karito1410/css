@@ -8,123 +8,45 @@
 @import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto+Slab:wght@100..900&display=swap');
-            
+
 body {
     /*Tipo de letra y Color del titulo*/
-    font-family: 'Arial', sans-serif;
+    font-family: Georgia, 'Times New Roman', Times, serif;
     line-height: 1.6;
     color: rgb(0, 0, 0);
     
     /*background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);*/
+    
 }
+
+
+
 
 /* Header */
 .header {
-    background: rgba( black, black, blue, alpha);
+    background: rgba( black, black,#fff, alpha);
     backdrop-filter: blur(10px);
     padding: 1rem 0;
     position: fixed;
     width: 100%;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);}
-   
-/*  Modal Login  */
-.modal {
-  display: none;
-  position: fixed;
-  z-index: 2000;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0,0,0,0.5);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.btn-login{
+   padding: 8px 15px;
+   background: #007bff;
+   color:#fff;
+   border-radius: 5px;
+   text-decoration: none;
+   font-weight: bold;
+
+}
+.btn-login-hover{
+    background:#0056b3;
 }
 
-.modal-content {
-  background: #fff;
-  margin: 10% auto;
-  padding: 2rem;
-  border-radius: 10px;
-  width: 300px;
-  text-align: center;
-  position: relative;
-}
-
-.modal-content h2 {
-  margin-bottom: 1rem;
-}
-
-.modal-content input {
-  width: 100%;
-  margin-bottom: 1rem;
-  padding: 0.8rem;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-
-.modal-content button {
-  width: 100%;
-}
-
-.close {
-  position: absolute;
-  top: 10px;
-  right: 15px;
-  font-size: 22px;
-  cursor: pointer;
-}
-
-/* ===== Dashboard ===== */
-.admin-dashboard {
-  display: flex;
-  height: 100vh;
-  background: #f4f6f9;
-}
-
-.sidebar {
-  width: 220px;
-  background: #020E57;
-  color: white;
-  padding: 2rem 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.sidebar h3 {
-  margin-bottom: 1rem;
-  text-align: center;
-}
-
-.sidebar a {
-  color: white;
-  text-decoration: none;
-  padding: 0.7rem 1rem;
-  border-radius: 5px;
-  transition: background 0.3s;
-}
-
-.sidebar a:hover {
-  background: #f303cf;
-}
-
-.dashboard-content {
-  flex: 1;
-  padding: 2rem;
-  overflow-y: auto;
-}
-
-.dashboard-content header {
-  margin-bottom: 2rem;
-}
-
-.panel-section {
-  background: white;
-  padding: 2rem;
-  border-radius: 10px;
-  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
-}
 
 .nav {
     max-width: 1200px;
@@ -134,6 +56,7 @@ body {
     align-items:center;
     padding: 0 2rem;
     position: relative;
+    color:#fff
 }
 /*Tamaño de donde esta el logo y el titulo*/
 .logo {
@@ -156,12 +79,12 @@ body {
 }
 
 .nav-links a:hover {
-    color: #1134cf;
+    color: #fff;
 }
 
 .sesion{
     color: #fff !important;
-    background: linear-gradient(120deg,rgb(255, 0, 183) 0%, rgba(95, 131, 177, 1) 73%);
+    background: linear-gradient(120deg,#ff6600 0%, #ff086f 73%);
     padding: 10px;
     border-radius: 25px;
 }
@@ -173,6 +96,7 @@ body {
     flex-direction: column;
     cursor: pointer;
     padding:5px;
+
 }
 
 .mobile-menu-btn span {
@@ -294,8 +218,8 @@ body {
 .btn {
     display: inline-block;
     padding: 1rem 2rem;
-    background: linear-gradient(90deg,rgb(255, 0, 183) 0%, rgba(95, 131, 177, 1) 63%);
-    color: white;10
+    background: linear-gradient(90deg,#ff6600 0%, rgba(255, 8, 111) 63%);
+    color: white;
     text-decoration: none;
     border-radius: 50px;
     font-weight: 600;
@@ -306,7 +230,7 @@ body {
 
 .btn:hover {
     transform: translateY(-10px);
-    box-shadow: 0 6px 25px #f303cf;
+    box-shadow: 0 6px 25px #ff6600;
 }
 
 /* Floating Elements */
@@ -368,6 +292,7 @@ body {
     margin-bottom: 3rem;
     color: #333;
     position: relative;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
 }
 
 .section-title::after {
@@ -375,7 +300,7 @@ body {
     /*Subrrayado de "Nuestros Productos"*/
     width: 80px;
     height: 4px;
-    background: linear-gradient(45deg, #667eea, #764ba2);
+    background: linear-gradient(45deg, #ff086f, #ff08);
     display: block;
     margin: 1rem auto;
     border-radius: 2px;
@@ -418,7 +343,8 @@ body {
 .product-card h3 {
     font-size: 1.5rem;
     margin-bottom: 1rem;
-    color: #2b2121;
+    color: rgb(255, 102, 0);
+    font-family:Georgia, 'Times New Roman', Times, serif;
 }
 
 .product-card p {
@@ -429,7 +355,7 @@ body {
 .price {
     font-size: 1.8rem;
     font-weight: bold;
-    color: #7b0b9d;
+    color: rgba( 255, 8, 111);
     margin-bottom: 1rem;
 }
 
@@ -450,6 +376,7 @@ body {
     font-size: 2.5rem;
     margin-bottom: 1.5rem;
     color: #75807f;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .about-text p {
@@ -474,6 +401,7 @@ body {
     padding: 5rem 0;
     background: #333;
     color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .contact-content {
@@ -529,7 +457,7 @@ textarea {
 }
 
 .btn-submit {
-    background: linear-gradient(120deg,rgba(33, 39, 123, 1) 0%, rgba(95, 131, 177, 1) 73%);
+    background: linear-gradient(120deg,rgb(255, 102, 0) 0%, rgba( 255, 8, 111) 73%);
     padding: 1rem 2rem;
     border: none;
     border-radius: 50px;
@@ -570,7 +498,7 @@ textarea {
   transition: background-color 0.3s, transform 0.3s;
 }
 .btn_flotante a:hover {
-  background-color: #22BE2F;
+  background-color: #54fa54;
   transform: translateY(-30px);
 }
  .btn_flotante a img{ 
@@ -763,7 +691,7 @@ textarea {
 
     .sesion{
     color: #fff !important;
-    background: linear-gradient(9deg,rgba(2, 0, 36, 1) 0%, rgba(169, 6, 184, 1) 35%, rgba(122, 162, 255, 1) 100%);
+    background: linear-gradient(9deg,rgba(255,102,0) 0%, rgba(255, 8,  111) 35%, rgba(#ff08) 100%);
     
     padding: 15px;
     border-radius: 25px;
@@ -889,5 +817,54 @@ textarea {
 
     .hero-content {
         padding: 1rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
     }
 }
